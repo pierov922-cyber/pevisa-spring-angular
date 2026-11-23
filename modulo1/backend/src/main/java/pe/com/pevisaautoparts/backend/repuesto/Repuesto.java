@@ -7,7 +7,7 @@ public record Repuesto(Long id,
                        String nombre,
                        String marca,
                        String categoria,
-                       Integer stockl,
+                       Integer stock,
                        BigDecimal precio) {
 
 
